@@ -1017,8 +1017,8 @@
     </option>
     <option name="INLAY_DEFAULT">
       <value>
-        <option name="FOREGROUND" value="1f1f1f" />
-        <option name="BACKGROUND" value="b5b5b5" />
+        <option name="FOREGROUND" value="78736e" />
+        <option name="BACKGROUND" value="2f2f2f" />
       </value>
     </option>
     <option name="INLINE_PARAMETER_HINT">
@@ -1079,6 +1079,7 @@
     <option name="JS.GLOBAL_VARIABLE" baseAttributes="DEFAULT_GLOBAL_VARIABLE" />
     <option name="JS.INSTANCE_MEMBER_FUNCTION" baseAttributes="DEFAULT_INSTANCE_METHOD" />
     <option name="JS.INSTANCE_MEMBER_FUNCTION" baseAttributes="DEFAULT_INSTANCE_METHOD" />
+    <option name="JS.JSX_CLIENT_COMPONENT" baseAttributes="XML_CUSTOM_TAG_NAME" />
     <option name="JS.LOCAL_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE" />
     <option name="JS.NULL_UNDEFINED">
       <value>
@@ -1242,12 +1243,12 @@
         <option name="FONT_TYPE" value="1" />
       </value>
     </option>
-    </option>
     <option name="MATCHED_TAG_NAME">
       <value>
         <option name="FOREGROUND" value="ffef28" />
         <option name="FONT_TYPE" value="1" />
       </value>
+    </option>
     <option name="NG.BANANA_BINDING_ATTR_NAME">
       <value>
         <option name="FOREGROUND" value="f0b070" />
@@ -1731,9 +1732,9 @@
         <option name="FOREGROUND" value="b33f3c" />
       </value>
     </option>
-    </option>
     <option name="XML_ATTRIBUTE_NAME" baseAttributes="DEFAULT_ATTRIBUTE" />
     <option name="XML_CUSTOM_TAG_NAME" baseAttributes="XML_TAG_NAME" />
+    <option name="XML_ENTITY_REFERENCE" baseAttributes="DEFAULT_ENTITY" />
     <option name="XML_PROLOGUE">
       <value>
         <option name="FOREGROUND" value="999999" />
@@ -1744,17 +1745,12 @@
         <option name="FOREGROUND" value="999999" />
       </value>
     </option>
-    <option name="XML_TAG_NAME">
-      <value>
-        <option name="FOREGROUND" value="fc618d" />
-      </value>
-    </option>
-    </option>
     <option name="XML_TAG_DATA">
       <value>
         <option name="FOREGROUND" value="c8c8c8" />
       </value>
     </option>
+    <option name="XML_TAG_NAME" baseAttributes="DEFAULT_KEYWORD" />
     <option name="YAML_ANCHOR">
       <value>
         <option name="FOREGROUND" value="fd9353" />
