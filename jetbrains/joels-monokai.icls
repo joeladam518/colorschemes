@@ -361,7 +361,7 @@
     </option>
     <option name="CSS.FUNCTION">
       <value>
-        <option name="FOREGROUND" value="a9dc76" />
+        <option name="FOREGROUND" value="8fdc8f" />
       </value>
     </option>
     <option name="CSS.HASH">
@@ -684,7 +684,7 @@
     </option>
     <option name="DEFAULT_OPERATION_SIGN">
       <value>
-        <option name="FOREGROUND" value="afc8c8" />
+        <option name="FOREGROUND" value="909090" />
       </value>
     </option>
     <option name="DEFAULT_PARAMETER">
@@ -991,7 +991,7 @@
     </option>
     <option name="GO_OPERATOR">
       <value>
-        <option name="FOREGROUND" value="afc8c8" />
+        <option name="FOREGROUND" value="909090" />
       </value>
     </option>
     <option name="GO_PACKAGE">
@@ -1385,7 +1385,7 @@
     </option>
     <option name="KOTLIN_AMPERSAND">
       <value>
-        <option name="FOREGROUND" value="afc8c8" />
+        <option name="FOREGROUND" value="909090" />
       </value>
     </option>
     <option name="KOTLIN_ANNOTATION">
@@ -1396,7 +1396,7 @@
     </option>
     <option name="KOTLIN_ARROW">
       <value>
-        <option name="FOREGROUND" value="afc8c8" />
+        <option name="FOREGROUND" value="909090" />
       </value>
     </option>
     <option name="KOTLIN_BACKING_FIELD_VARIABLE">
@@ -1496,7 +1496,7 @@
     </option>
     <option name="KOTLIN_EXCLEXCL">
       <value>
-        <option name="FOREGROUND" value="afc8c8" />
+        <option name="FOREGROUND" value="909090" />
       </value>
     </option>
     <option name="KOTLIN_EXTENSION_FUNCTION_CALL">
@@ -1582,7 +1582,7 @@
     </option>
     <option name="KOTLIN_OPERATION_SIGN">
       <value>
-        <option name="FOREGROUND" value="afc8c8" />
+        <option name="FOREGROUND" value="909090" />
       </value>
     </option>
     <option name="KOTLIN_PACKAGE_FUNCTION_CALL">
@@ -1610,12 +1610,12 @@
     </option>
     <option name="KOTLIN_QUEST">
       <value>
-        <option name="FOREGROUND" value="afc8c8" />
+        <option name="FOREGROUND" value="909090" />
       </value>
     </option>
     <option name="KOTLIN_SAFE_ACCESS">
       <value>
-        <option name="FOREGROUND" value="afc8c8" />
+        <option name="FOREGROUND" value="909090" />
       </value>
     </option>
     <option name="KOTLIN_SEMICOLON">
@@ -2022,7 +2022,7 @@
     </option>
     <option name="OC.OPERATION_SIGN">
       <value>
-        <option name="FOREGROUND" value="afc8c8" />
+        <option name="FOREGROUND" value="909090" />
       </value>
     </option>
     <option name="OC.OVERLOADED_OPERATOR">
@@ -2079,7 +2079,7 @@
     </option>
     <option name="OC.STRUCT_FIELD">
       <value>
-        <option name="FOREGROUND" value="afaf" />
+        <option name="FOREGROUND" value="dcdcdc" />
       </value>
     </option>
     <option name="OC.STRUCT_LIKE">
@@ -2472,7 +2472,7 @@
     </option>
     <option name="ReSharper.CPP_STRUCT_FIELD_IDENTIFIER">
       <value>
-        <option name="FOREGROUND" value="00afaf" />
+        <option name="FOREGROUND" value="dcdcdc" />
       </value>
     </option>
     <option name="ReSharper.CPP_STRUCT_IDENTIFIER">
@@ -2716,7 +2716,7 @@
     </option>
     <option name="SWIFT_OPERATION_SIGN">
       <value>
-        <option name="FOREGROUND" value="afc8c8" />
+        <option name="FOREGROUND" value="909090" />
       </value>
     </option>
     <option name="SWIFT_PARAMETER">
@@ -3105,7 +3105,7 @@
     </option>
     <option name="org.rust.OPERATORS">
       <value>
-        <option name="FOREGROUND" value="afc8c8" />
+        <option name="FOREGROUND" value="909090" />
       </value>
     </option>
     <option name="org.rust.PARAMETER">
