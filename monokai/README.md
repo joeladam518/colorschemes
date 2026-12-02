@@ -1,6 +1,6 @@
 # Joel's Monokai
 
-Custom dark Monokai-inspired color scheme for JetBrains IDEs, Sublime Text, and Vim / Neovim.
+Custom dark Monokai-inspired color scheme for JetBrains IDEs, Sublime Text, VS Code, and Vim / Neovim.
 
 ## Install
 
@@ -15,6 +15,11 @@ Custom dark Monokai-inspired color scheme for JetBrains IDEs, Sublime Text, and 
 1. Copy [`sublime/joels-monokai.sublime-color-scheme`](sublime/joels-monokai.sublime-color-scheme) and [`sublime/joels-monokai.sublime-theme`](sublime/joels-monokai.sublime-theme) into your `Packages/User/` folder.
 2. Open the Command Palette and run **UI: Select Color Scheme** → `joels-monokai`.
 3. Run **UI: Select Theme** → `joels-monokai.sublime-theme` for the matching UI chrome.
+
+### VS Code
+
+1. Copy or symlink [`vscode/`](vscode/package.json) to `~/.vscode/extensions/joels-monokai`.
+2. Restart VS Code and select **Joel's Monokai** via **Preferences: Color Theme**.
 
 ### Vim & Neovim
 

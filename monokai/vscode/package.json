@@ -1,0 +1,22 @@
+{
+  "name": "joels-monokai",
+  "displayName": "Joel's Monokai",
+  "description": "Custom dark Monokai-inspired color theme for VS Code",
+  "version": "1.0.0",
+  "publisher": "joelhaker",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Joel's Monokai",
+        "uiTheme": "vs-dark",
+        "path": "./themes/joels-monokai-color-theme.json"
+      }
+    ]
+  }
+}

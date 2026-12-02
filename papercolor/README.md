@@ -1,6 +1,6 @@
 # Joel's PaperColor
 
-Custom dark PaperColor / Monokai hybrid color scheme for JetBrains IDEs, Sublime Text, and Vim / Neovim.
+Custom dark PaperColor / Monokai hybrid color scheme for JetBrains IDEs, Sublime Text, VS Code, and Vim / Neovim.
 
 ## Install
 
@@ -15,6 +15,11 @@ Custom dark PaperColor / Monokai hybrid color scheme for JetBrains IDEs, Sublime
 1. Copy [`sublime/joels-papercolor.sublime-color-scheme`](sublime/joels-papercolor.sublime-color-scheme) and [`sublime/joels-papercolor.sublime-theme`](sublime/joels-papercolor.sublime-theme) into your `Packages/User/` folder.
 2. Open the Command Palette and run **UI: Select Color Scheme** → `joels-papercolor`.
 3. Run **UI: Select Theme** → `joels-papercolor.sublime-theme` for the matching UI chrome.
+
+### VS Code
+
+1. Copy or symlink [`vscode/`](vscode/package.json) to `~/.vscode/extensions/joels-papercolor`.
+2. Restart VS Code and select **Joel's PaperColor** via **Preferences: Color Theme**.
 
 ### Vim & Neovim
 

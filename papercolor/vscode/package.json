@@ -1,0 +1,22 @@
+{
+  "name": "joels-papercolor",
+  "displayName": "Joel's PaperColor",
+  "description": "Custom dark PaperColor/Monokai hybrid color theme for VS Code",
+  "version": "1.0.0",
+  "publisher": "joelhaker",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Joel's PaperColor",
+        "uiTheme": "vs-dark",
+        "path": "./themes/joels-papercolor-color-theme.json"
+      }
+    ]
+  }
+}
